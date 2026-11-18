@@ -19,7 +19,6 @@
 # in the templates via {{ site.myvariable }}.
 
 title: Jean Barkhuysen
-email: jbarkhuysen@netflix.com
 description: >-
   MTS at Anthropic; ex-Netflix, ex-Google. Former surname de Klerk.
 
